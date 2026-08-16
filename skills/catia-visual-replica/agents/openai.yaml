@@ -1,0 +1,6 @@
+interface:
+  display_name: "CATIA Visual Replica"
+  short_description: "根据标注尺寸与参考图完成 CATIA V5 视觉 1:1 复刻"
+  default_prompt: "Use $catia-visual-replica to reproduce the supplied reference image as a detailed, calibrated CATIA V5 visual model."
+policy:
+  allow_implicit_invocation: true
